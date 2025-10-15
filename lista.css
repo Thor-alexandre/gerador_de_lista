@@ -1,5 +1,5 @@
 body {
-    font-family: Arial, sans-serif;
+    font-family: 'Geologica', sans-serif;
     background-color: #f9f9f9;
     padding: 40px;
     display: flex;
@@ -46,7 +46,6 @@ button {
     transition: background-color 0.2s;
 }
 
-/* Botão azul: Adicionar */
 #botaoAdicionarAluno {
     background-color: #007bff;
 }
@@ -58,11 +57,10 @@ button {
     cursor: not-allowed;
 }
 
-/* Botão verde: Gerar lista */
 #botaoGerarLista {
     background-color: #28a745;
     display: block;
-    margin: 10px auto; /* Centraliza horizontalmente */
+    margin: 10px auto;
     width: 80%;
     text-align: center;
 }
@@ -70,7 +68,6 @@ button {
     background-color: #1e7e34;
 }
 
-/* 🧹 Botão vermelho: Limpar lista (à direita) */
 #botaoLimparLista {
     background-color: #dc3545;
     float: right;
